@@ -8,7 +8,7 @@ Este repositorio solo contiene los instaladores y el archivo `version.json` con 
 
 Descarga siempre la última versión desde [Releases](../../releases/latest): el archivo se llama `PDE-Setup-<versión>.exe`.
 
-Requisitos: Windows 10 o superior (64 bits). No necesitas instalar Java ni permisos de administrador.
+Requisitos: Windows 10 o superior (64 bits). No necesitas instalar Java ni permisos de administrador. P.D.E funciona sin internet, pero necesita conectarse al menos una vez cada 30 días para verificar la licencia.
 
 ## Instalar y activar
 
@@ -46,6 +46,6 @@ Para restaurar una copia: cierra P.D.E, abre `%APPDATA%\PDE\`, reemplaza `pde.db
 
 ## Actualizar
 
-En P.D.E, entra a **Actualizaciones → Buscar actualizaciones**. Si hay una versión nueva, verás sus notas y el botón **Actualizar** (solo se habilita con la caja cerrada). La aplicación descarga el instalador, comprueba que sea auténtico y lo ejecuta. Tus datos y tu licencia se conservan. Al terminar, abre P.D.E con el ícono de siempre.
+P.D.E busca actualizaciones cada vez que se abre y te avisa si hay una versión nueva. También puedes entrar a **Actualizaciones → Buscar actualizaciones**. Si hay una versión nueva, verás sus notas y el botón **Actualizar** (solo se habilita con la caja cerrada). La aplicación descarga la actualización, comprueba que sea auténtica, se cierra, muestra una barra de progreso mientras se instala y se abre sola en la versión nueva. No tienes que descargar otro instalador. Tus datos y tu licencia se conservan.
 
 Las actualizaciones no se aplican solas: tú decides cuándo.
