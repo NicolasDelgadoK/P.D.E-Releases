@@ -36,13 +36,12 @@ Todo lo que registras se guarda en tu computador, en la carpeta `%APPDATA%\PDE\`
 - `pde.db`: la base de datos (mesas, productos, ventas y cierres).
 - `fotos\`: las fotos de los productos.
 - `licencia.lic`: tu licencia.
-- `backups\`: copias que la aplicación hace antes de actualizar.
 
-Instalar una versión nueva o desinstalar la aplicación **no borra** esta carpeta.
+Instalar una versión nueva, actualizar o desinstalar la aplicación **no borra** esta carpeta.
 
-**Haz copias de seguridad con frecuencia.** En P.D.E, entra a **Historial y respaldo → Crear copia de seguridad** y guarda el archivo en una memoria USB.
+**Haz copias de seguridad con frecuencia:** con P.D.E cerrado, copia la carpeta `%APPDATA%\PDE\` completa a una memoria USB. Para restaurarla, cierra P.D.E, vuelve a poner esa carpeta en su lugar y abre P.D.E.
 
-Para restaurar una copia: cierra P.D.E, abre `%APPDATA%\PDE\`, reemplaza `pde.db` por la copia (renómbrala como `pde.db`) y abre P.D.E de nuevo.
+La licencia solo funciona en el computador para el que se emitió: copiar la carpeta o el programa a otro computador no lo activa allí.
 
 ## Actualizar
 
