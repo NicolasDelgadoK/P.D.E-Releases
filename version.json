@@ -1,7 +1,7 @@
 {
-  "version": "1.1.0",
-  "url": "https://github.com/NicolasDelgadoK/P.D.E-Releases/releases/download/v1.1.0/PDE-Setup-1.1.0.exe",
-  "sha256": "1f2e22650212e33c7271be2406e1d02b448361ed15965704b75cb2b2cfc09921",
-  "firma": "OIzCXQD1JsIHyiyZCsM00LohU0H8-sLy_ON9XcC50J2JfS47nbA8aU5Wn7Hkz61steexDaj9GN1InoT7vnt6Ag",
-  "notas": "Agrega nueva venta rapida."
+  "version": "1.1.1",
+  "url": "https://github.com/NicolasDelgadoK/P.D.E-Releases/releases/download/v1.1.1/PDE-Setup-1.1.1.exe",
+  "sha256": "6d53c138fbdc8e3c26c6055e153e912fc039166820a8763135a1f6c73bc808ad",
+  "firma": "i3XZv9UOBLPqQMLbhabKE_oFTEhMV5LVQiwpK1ZqZDfin_h7mhaD45C1PvaRle9CRtt8wBF_9guYs8YyBGwdBg",
+  "notas": "Esta versión trae contiene corrección de errores y mejoras del rendimiento."
 }
