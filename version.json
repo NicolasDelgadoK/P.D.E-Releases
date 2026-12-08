@@ -1,7 +1,7 @@
 {
-  "version": "1.1.1",
-  "url": "https://github.com/NicolasDelgadoK/P.D.E-Releases/releases/download/v1.1.1/PDE-Setup-1.1.1.exe",
-  "sha256": "6d53c138fbdc8e3c26c6055e153e912fc039166820a8763135a1f6c73bc808ad",
-  "firma": "i3XZv9UOBLPqQMLbhabKE_oFTEhMV5LVQiwpK1ZqZDfin_h7mhaD45C1PvaRle9CRtt8wBF_9guYs8YyBGwdBg",
-  "notas": "Esta versión trae contiene corrección de errores y mejoras del rendimiento."
+  "version": "1.1.2",
+  "url": "https://github.com/NicolasDelgadoK/P.D.E-Releases/releases/download/v1.1.2/PDE-Setup-1.1.2.exe",
+  "sha256": "d97d49df2d4b6cc7040f04a84697d169c6594fdd87519e73f6310156ebe21e60",
+  "firma": "UKfPyndDfdAyiLmEtg5qaXKZwxWbKng0ZP1h9AWpmNiPSAiCDtxGUuBE-nCUUwFTf7QObCrKcJmS2R4Zojy6BA",
+  "notas": "Esta actualización trae mejoras en la optimización y en la interfaz."
 }
