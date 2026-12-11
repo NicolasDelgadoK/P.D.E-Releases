@@ -1,7 +1,7 @@
 {
-  "version": "1.1.3",
-  "url": "https://github.com/NicolasDelgadoK/P.D.E-Releases/releases/download/v1.1.3/PDE-Setup-1.1.3.exe",
-  "sha256": "9ad1314099c17be0a9121e80665dd8f5d78d9ffdca05547cc8c60c163fcc0dc2",
-  "firma": "b5IHllzGPrCAquVID3l2z_uXxF9m_HiEJUNhb6UMMStyCjscCt0IpKZdUu0b4U2f3uN6eWb0DMC9qBaaqHerAw",
-  "notas": "Esta nueva versión trae mejoras en el rendimiento de la aplicación y óptimizaciones de la bateria."
+  "version": "1.1.4",
+  "url": "https://github.com/NicolasDelgadoK/P.D.E-Releases/releases/download/v1.1.4/PDE-Setup-1.1.4.exe",
+  "sha256": "8ed4cb6ca4adae0547bf99ba92a9b24f49da971d110f5a96b3898157e2e1da67",
+  "firma": "lZvjiulBcW9PVf14w_yIuICedvYE8n6WPem85gxJqD8TODqIdQw-9jy-kTScIs-UmqktnqMY8ICtHA88JlwvCQ",
+  "notas": "Optimización y mejoras en el rendimiento"
 }
